@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vishal's responsive student portfolio">
+  <title>Vishal | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="#home">Vishal<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-text">
+        <p class="eyebrow">Hello, welcome to my portfolio</p>
+        <h1>Hi, I'm <span>Vishal</span></h1>
+        <h2>A <span class="animated-role">Cyber Security Student</span></h2>
+        <p>I'm learning to build secure, modern and responsive websites while exploring the world of technology and cybersecurity.</p>
+        <div class="hero-buttons">
+          <a class="btn primary" href="#projects">Explore Projects</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative illustration">
+        <div class="avatar"><span>V</span></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="floating-tag">HTML • CSS • Cyber Security</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">A little about me</p><h2>About Me</h2></div>
+      <div class="about-card">
+        <p>I'm a college student pursuing BCA in Cyber Security. I enjoy learning about web development, networking, programming and digital security. My goal is to develop practical skills and create useful projects as I grow into a technology professional.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading"><p class="eyebrow">What I'm learning</p><h2>My Skills</h2></div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>HTML</h3><p>Building structured web pages.</p></article>
+        <article class="skill-card"><div class="skill-icon">✦</div><h3>CSS</h3><p>Styling and responsive layouts.</p></article>
+        <article class="skill-card"><div class="skill-icon">⌁</div><h3>Python</h3><p>Learning programming fundamentals.</p></article>
+        <article class="skill-card"><div class="skill-icon">◈</div><h3>Cyber Security</h3><p>Exploring security concepts.</p></article>
+        <article class="skill-card"><div class="skill-icon">▤</div><h3>Networking</h3><p>Learning networks and protocols.</p></article>
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Git & GitHub</h3><p>Version control and collaboration.</p></article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">Things I've worked on</p><h2>My Projects</h2></div>
+      <div class="projects-grid">
+        <article class="project-card"><div class="project-number">01</div><h3>Personal Portfolio</h3><p>A responsive website showcasing my profile, skills and projects, built using HTML and CSS.</p><span class="project-label">HTML • CSS</span></article>
+        <article class="project-card"><div class="project-number">02</div><h3>Security Awareness</h3><p>A sample awareness page with tips on passwords, phishing and safer browsing practices.</p><span class="project-label">Web Design • Security</span></article>
+        <article class="project-card"><div class="project-number">03</div><h3>Python Practice</h3><p>Small beginner programming exercises to practise logic, input and output, and problem solving.</p><span class="project-label">Python</span></article>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="section-heading"><p class="eyebrow">Let's connect</p><h2>Contact Me</h2></div>
+      <form class="contact-form" action="#" method="post">
+        <label for="name">Name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
+        <label for="email">Email</label><input id="email" name="email" type="email" placeholder="Enter your email" required>
+        <label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+        <button class="btn primary" type="submit">Send Message</button>
+        <p class="form-note">Demo form: submission is not connected to a backend.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Vishal | Personal Portfolio</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+</body>
+</html>
